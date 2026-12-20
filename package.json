@@ -1,1 +1,36 @@
-{"activationEvents":[],"categories":["Other"],"contributes":{"commands":[{"command":"gstinChecker.checkSelection","title":"GSTIN Checker: Check selected text"},{"command":"gstinChecker.checkInput","title":"GSTIN Checker: Check a value"}]},"description":"Validate India GSTIN (with checksum), PAN and IFSC formats from the editor. Screening only. By Muse Studio.","displayName":"GSTIN Checker — India GSTIN/PAN/IFSC","engines":{"vscode":"^1.85.0"},"license":"MIT","main":"./src/extension.js","name":"gstin-checker","publisher":"musestudio-ops","version":"1.0.0"}
+{
+  "activationEvents": [],
+  "categories": [
+    "Other"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "gstinChecker.checkSelection",
+        "title": "GSTIN Checker: Check selected text"
+      },
+      {
+        "command": "gstinChecker.checkInput",
+        "title": "GSTIN Checker: Check a value"
+      }
+    ]
+  },
+  "description": "Validate India GSTIN (with checksum), PAN and IFSC formats from the editor. Screening only. By Muse Studio.",
+  "displayName": "GSTIN Checker \u2014 India GSTIN/PAN/IFSC",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "license": "MIT",
+  "main": "./src/extension.js",
+  "name": "gstin-checker",
+  "publisher": "musestudio-ops",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/musestudio-ops/gstin-checker-vscode"
+  },
+  "homepage": "https://github.com/musestudio-ops/gstin-checker-vscode",
+  "bugs": {
+    "url": "https://github.com/musestudio-ops/gstin-checker-vscode/issues"
+  }
+}
